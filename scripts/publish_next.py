@@ -35,11 +35,14 @@ def wait(cid):
 
 
 def main():
-    today = dt.datetime.now(ZoneInfo("America/Toronto")).date().isoformat()
+    now_dt = dt.datetime.now(ZoneInfo("America/Toronto"))
+    today = now_dt.date().isoformat()
+    now = now_dt.strftime("%Y-%m-%dT%H:%M")
     queue = json.load(open("queue.json"))
     posted = json.load(open("posted.json"))
     done = {p["slug"] for p in posted}
-    due = [q for q in queue if q["slug"] not in done and q["date"] <= today]
+    due = sorted([q for q in queue if q["slug"] not in done and q.get("at", q.get("date", "") + "T00:00") <= now],
+                 key=lambda q: q.get("at", q.get("date", "") + "T00:00"))
     if not due:
         print("Nothing due today.")
         return

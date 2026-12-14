@@ -1,4 +1,70 @@
 [
-  {"slug": "2026-12-welcome", "date": "2026-12-13"},
-  {"slug": "2026-12-deadlines-2027", "date": "2026-12-14"}
+  {
+    "slug": "2026-12-welcome",
+    "at": "2026-12-13T12:00"
+  },
+  {
+    "slug": "2026-12-deadlines-2027",
+    "at": "2026-12-14T12:00"
+  },
+  {
+    "slug": "2026-12-countdown-intro",
+    "at": "2026-12-14T19:00"
+  },
+  {
+    "slug": "2026-12-persona-overview",
+    "at": "2026-12-15T12:00"
+  },
+  {
+    "slug": "2026-12-tfsa-withdrawal-timing",
+    "at": "2026-12-15T19:00"
+  },
+  {
+    "slug": "2026-12-employees-1-income-slips",
+    "at": "2026-12-16T12:00"
+  },
+  {
+    "slug": "2026-12-fhsa-deadline",
+    "at": "2026-12-16T19:00"
+  },
+  {
+    "slug": "2026-12-employees-2-lower-your-tax",
+    "at": "2026-12-17T12:00"
+  },
+  {
+    "slug": "2026-12-resp-grant",
+    "at": "2026-12-17T19:00"
+  },
+  {
+    "slug": "2026-12-employees-3-mistakes",
+    "at": "2026-12-18T12:00"
+  },
+  {
+    "slug": "2026-12-donations",
+    "at": "2026-12-18T19:00"
+  },
+  {
+    "slug": "2026-12-investors-1-accounts",
+    "at": "2026-12-19T12:00"
+  },
+  {
+    "slug": "2026-12-cra-scams",
+    "at": "2026-12-19T19:00"
+  },
+  {
+    "slug": "2026-12-investors-2-mistakes",
+    "at": "2026-12-20T12:00"
+  },
+  {
+    "slug": "2026-12-couples-1-both-file",
+    "at": "2026-12-20T19:00"
+  },
+  {
+    "slug": "2026-12-gig-1-basics",
+    "at": "2026-12-21T12:00"
+  },
+  {
+    "slug": "2026-12-my-account",
+    "at": "2026-12-21T19:00"
+  }
 ]
