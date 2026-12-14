@@ -1,8 +1,7 @@
 name: Publish next Instagram post
 on:
   schedule:
-    - cron: "17 17 * * *"   # 12:17 pm Toronto (EST)
-    - cron: "17 0 * * *"    # 7:17 pm Toronto (EST)
+    - cron: "7,37 15-23 * * *"   # every 30 min, 10:07 am-6:37 pm Toronto (EST)
   workflow_dispatch: {}      # "Run workflow" button for a manual post
 permissions:
   contents: write
