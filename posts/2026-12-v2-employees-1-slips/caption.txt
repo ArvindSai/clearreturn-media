@@ -1,0 +1,22 @@
+Employees, part 1: which slips you'll get, what each means, and when it's due.
+
+• If you had a job → T4, Employment income: Box 14 = your pay · Box 22 = tax already paid (Mar 1)
+• If you got a pension, scholarship or other payment → T4A, Pension, scholarship, other: Income that isn't a regular paycheque (Mar 1)
+• If you received EI → T4E, EI benefits: From Service Canada
+• If your bank paid interest or you got dividends → T5, Interest and dividends: No slip under $50 — still report it (Mar 1)
+• If you held mutual funds or ETFs → T3, Funds, ETFs, trusts: Due later — wait for it before filing (Mar 31)
+• If you sold stocks or ETFs → T5008, Investments you sold: Shows sale price — track what you paid (Mar 1)
+
+Got none of these but still earned money? It still counts. Report all income, slip or not.
+
+Do this next:
+1. Count your T4s. One per employer, even a short job.
+2. Check box 14. Compare it with year-to-date pay on your last pay stub.
+3. Report all interest. Even when there's no T5.
+4. Wait for T3s. They're due later, by March 31.
+
+Save this for tax season and share it with someone who needs it.
+
+Source: canada.ca. Information, not advice.
+
+#TaxSlips #T4 #T5 #CanadianTax #TaxSeason
