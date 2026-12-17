@@ -6,7 +6,7 @@ Your notice of assessment, decoded: what's on it and what to do with it.
   – RRSP deduction limit: For next year
   – Unused RRSP: Not yet deducted
 • Found a mistake?: Use Change my return in your CRA account.
-• Disagree?: 90 days from the notice date to file a dispute.
+• Disagree?: Object by the later of 90 days after the notice or 1 year after the filing deadline.
 • Email alerts: Get told when it's ready in your CRA account.
 
 Owe money?: Pay by April 30. Interest starts after that.
@@ -18,6 +18,10 @@ Do this next:
 
 Save this for tax season and share it with someone who needs it.
 
-Source: canada.ca. Information, not advice.
+Information, not advice.
+
+Sources:
+• https://www.canada.ca/en/services/taxes/income-tax/personal-income-tax/after-you-file/noa-nor.html
+• https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/file-objection-cppei-appeal-minister/income-tax-decision-tree.html
 
 #NoticeOfAssessment #CRA #CanadianTax #RRSP

@@ -14,10 +14,14 @@ Wrong slip?: Ask your employer for a corrected one.
 Do this next:
 1. Name, SIN and year. Make sure they're yours and correct.
 2. Box 14 vs your last pay stub. Year-to-date pay should match.
-3. Missing or wrong slip?. Ask your employer for a corrected one.
+3. Missing or wrong slip? Ask your employer for a corrected one.
 
 Save this for tax season and share it with someone who needs it.
 
-Source: canada.ca. Information, not advice.
+Information, not advice.
+
+Sources:
+• https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/completing-filing-information-returns/t4-information-employers/t4-slip/fill-t4-slip.html
+• https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/5000-g.html
 
 #T4 #Payroll #CanadianTax #TaxSeason

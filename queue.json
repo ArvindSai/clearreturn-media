@@ -28,7 +28,7 @@
     "at": "2026-12-16T17:00"
   },
   {
-    "slug": "2026-12-v2-employees-2-claims",
+    "slug": "2026-12-bank-cibc-smart-benefits",
     "at": "2026-12-17T10:30"
   },
   {
@@ -36,7 +36,7 @@
     "at": "2026-12-17T17:00"
   },
   {
-    "slug": "2026-12-v2-employees-3-mistakes",
+    "slug": "2026-12-bank-big6-summary",
     "at": "2026-12-18T10:30"
   },
   {
@@ -44,51 +44,51 @@
     "at": "2026-12-18T17:00"
   },
   {
-    "slug": "2026-12-v2-persona-investors",
+    "slug": "2026-12-v2-employees-2-claims",
     "at": "2026-12-19T10:30"
   },
   {
-    "slug": "2026-12-v2-cra-scams",
+    "slug": "2026-12-bank-cibc-fees-2027",
     "at": "2026-12-19T17:00"
   },
   {
-    "slug": "2026-12-v2-investors-1-accounts",
+    "slug": "2026-12-v2-employees-3-mistakes",
     "at": "2026-12-20T10:30"
   },
   {
-    "slug": "2026-12-v2-persona-couples",
+    "slug": "2026-12-bank-bmo-2027",
     "at": "2026-12-20T17:00"
   },
   {
-    "slug": "2026-12-v2-investors-2-mistakes",
+    "slug": "2026-12-v2-persona-investors",
     "at": "2026-12-21T10:30"
   },
   {
-    "slug": "2026-12-v2-couples-1-both-file",
+    "slug": "2026-12-v2-cra-scams",
     "at": "2026-12-21T17:00"
   },
   {
-    "slug": "2026-12-v2-persona-gig",
+    "slug": "2026-12-v2-investors-1-accounts",
     "at": "2026-12-22T10:30"
   },
   {
-    "slug": "2026-12-v2-gig-1-basics",
+    "slug": "2026-12-v2-persona-couples",
     "at": "2026-12-22T17:00"
   },
   {
-    "slug": "2026-12-v2-my-account",
+    "slug": "2026-12-v2-investors-2-mistakes",
     "at": "2026-12-23T10:30"
   },
   {
-    "slug": "2026-12-v2-dec31-checklist",
+    "slug": "2026-12-v2-couples-1-both-file",
     "at": "2026-12-23T17:00"
   },
   {
-    "slug": "2026-12-v2-return-5-steps",
+    "slug": "2026-12-v2-persona-gig",
     "at": "2026-12-24T10:30"
   },
   {
-    "slug": "2026-12-v2-solo-corp",
+    "slug": "2026-12-v2-gig-1-basics",
     "at": "2026-12-24T17:00"
   },
   {
@@ -96,47 +96,63 @@
     "at": "2026-12-25T10:30"
   },
   {
-    "slug": "2026-12-v2-which-return",
+    "slug": "2026-12-v2-dec31-checklist",
     "at": "2026-12-26T10:30"
   },
   {
-    "slug": "2026-12-v2-t4-boxes",
+    "slug": "2026-12-v2-my-account",
     "at": "2026-12-26T17:00"
   },
   {
-    "slug": "2026-12-v2-deadlines-2027",
+    "slug": "2026-12-v2-return-5-steps",
     "at": "2026-12-27T10:30"
   },
   {
-    "slug": "2026-12-v2-gig-gst",
+    "slug": "2026-12-v2-solo-corp",
     "at": "2026-12-27T17:00"
   },
   {
-    "slug": "2026-12-v2-newcomer",
+    "slug": "2026-12-v2-which-return",
     "at": "2026-12-28T10:30"
   },
   {
-    "slug": "2026-12-v2-free-filing",
+    "slug": "2026-12-v2-t4-boxes",
     "at": "2026-12-28T17:00"
   },
   {
-    "slug": "2026-12-v2-noa",
+    "slug": "2026-12-v2-deadlines-2027",
     "at": "2026-12-29T10:30"
   },
   {
-    "slug": "2026-12-v2-medical",
+    "slug": "2026-12-v2-gig-gst",
     "at": "2026-12-29T17:00"
   },
   {
-    "slug": "2026-12-v2-couples-share",
+    "slug": "2026-12-v2-newcomer",
     "at": "2026-12-30T10:30"
   },
   {
-    "slug": "2026-12-v2-students",
+    "slug": "2026-12-v2-free-filing",
     "at": "2026-12-30T17:00"
   },
   {
-    "slug": "2026-12-v2-instalments",
+    "slug": "2026-12-v2-noa",
     "at": "2026-12-31T10:30"
+  },
+  {
+    "slug": "2026-12-v2-medical",
+    "at": "2027-01-02T10:30"
+  },
+  {
+    "slug": "2026-12-v2-couples-share",
+    "at": "2027-01-02T17:00"
+  },
+  {
+    "slug": "2026-12-v2-students",
+    "at": "2027-01-03T10:30"
+  },
+  {
+    "slug": "2026-12-v2-instalments",
+    "at": "2027-01-03T17:00"
   }
 ]
